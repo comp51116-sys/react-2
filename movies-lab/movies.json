@@ -1,0 +1,118 @@
+{
+  "site": "CinemaClub",
+  "updatedAt": "2026-10-01",
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "genres": ["Action", "Sci-Fi"],
+      "rating": 8.8,
+      "duration": 148,
+      "available": true,
+      "director": { "name": "Christopher Nolan", "country": "UK" },
+      "cast": [
+        { "name": "Leonardo DiCaprio", "role": "Cobb" },
+        { "name": "Joseph Gordon-Levitt", "role": "Arthur" },
+        { "name": "Elliot Page", "role": "Ariadne" }
+      ],
+      "awards": { "oscars": 4, "nominations": 8 },
+      "reviews": [
+        { "score": 9, "text": "Mind-bending!", "author": { "username": "dana_k", "country": "IL" } },
+        { "score": 8, "text": "Great music", "author": { "username": "tom99", "country": "US" } }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Lion King",
+      "year": 1994,
+      "genres": ["Animation", "Drama", "Family"],
+      "rating": 8.5,
+      "duration": 88,
+      "available": true,
+      "director": { "name": "Roger Allers", "country": "USA" },
+      "cast": [
+        { "name": "Matthew Broderick", "role": "Simba" },
+        { "name": "James Earl Jones", "role": "Mufasa" },
+        { "name": "Jeremy Irons", "role": "Scar" }
+      ],
+      "awards": { "oscars": 2, "nominations": 4 },
+      "reviews": [
+        { "score": 10, "text": "A classic", "author": { "username": "noa_l", "country": "IL" } }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+      "year": 2014,
+      "genres": ["Sci-Fi", "Drama", "Adventure"],
+      "rating": 8.7,
+      "duration": 169,
+      "available": false,
+      "director": { "name": "Christopher Nolan", "country": "UK" },
+      "cast": [
+        { "name": "Matthew McConaughey", "role": "Cooper" },
+        { "name": "Anne Hathaway", "role": "Brand" },
+        { "name": "Jessica Chastain", "role": "Murph" }
+      ],
+      "awards": { "oscars": 1, "nominations": 5 },
+      "reviews": [
+        { "score": 9, "text": "Beautiful and sad", "author": { "username": "yossi_b", "country": "IL" } },
+        { "score": 7, "text": "Too long", "author": { "username": "tom99", "country": "US" } }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Parasite",
+      "year": 2019,
+      "genres": ["Thriller", "Drama"],
+      "rating": 8.5,
+      "duration": 132,
+      "available": true,
+      "director": { "name": "Bong Joon-ho", "country": "South Korea" },
+      "cast": [
+        { "name": "Song Kang-ho", "role": "Ki-taek" },
+        { "name": "Choi Woo-shik", "role": "Ki-woo" },
+        { "name": "Park So-dam", "role": "Ki-jung" }
+      ],
+      "awards": { "oscars": 4, "nominations": 6 },
+      "reviews": [
+        { "score": 10, "text": "Surprising every minute", "author": { "username": "maya_r", "country": "IL" } }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Toy Story",
+      "year": 1995,
+      "genres": ["Animation", "Comedy", "Family"],
+      "rating": 8.3,
+      "duration": 81,
+      "available": true,
+      "director": { "name": "John Lasseter", "country": "USA" },
+      "cast": [
+        { "name": "Tom Hanks", "role": "Woody" },
+        { "name": "Tim Allen", "role": "Buzz Lightyear" }
+      ],
+      "reviews": []
+    },
+    {
+      "id": 6,
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genres": ["Action", "Crime", "Drama"],
+      "rating": 9.0,
+      "duration": 152,
+      "available": false,
+      "director": { "name": "Christopher Nolan", "country": "UK" },
+      "cast": [
+        { "name": "Christian Bale", "role": "Bruce Wayne" },
+        { "name": "Heath Ledger", "role": "Joker" },
+        { "name": "Aaron Eckhart", "role": "Harvey Dent" }
+      ],
+      "awards": { "oscars": 2, "nominations": 8 },
+      "reviews": [
+        { "score": 10, "text": "Best Joker ever", "author": { "username": "dana_k", "country": "IL" } }
+      ]
+    }
+  ]
+}
